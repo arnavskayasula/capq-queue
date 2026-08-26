@@ -1,0 +1,16 @@
+{
+  "name": "capq-queue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Caption job queue backed by a local JSON store",
+  "author": "Ethan Reed",
+  "license": "MIT",
+  "bin": {
+    "capq": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
